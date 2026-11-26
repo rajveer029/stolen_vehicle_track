@@ -1,0 +1,142 @@
+{
+  "video_id": "VID-001",
+  "source_file": "cctv1.mp4",
+  "inference_file": "cctv1inference.mp4",
+  "processing_status": "completed",
+  "model_version": "synthetic-demo-bglog-v2",
+  "video_metadata": {
+    "duration_seconds": 90,
+    "fps": 30,
+    "resolution": "640x360",
+    "camera_id": "CAM-DEMO-001",
+    "recorded_at": "2026-11-20T14:30:00+05:30",
+    "location": {
+      "label": "Demo Location A"
+    }
+  },
+  "detections": [
+    {
+      "detection_id": "DET-001",
+      "track_id": "TRACK-7",
+      "timestamp_seconds": 1.22,
+      "frame_number": 373,
+      "vehicle": {
+        "type": "sedan",
+        "manufacturer": "Vauxhall",
+        "model": "Astra",
+        "colour": "Blue"
+      },
+      "registration": {
+        "text": "AP05J"
+      },
+      "candidate_matches": [
+        {
+          "stolen_vehicle_profile_id": "SVP-0001",
+          "visual_similarity": 0.91,
+          "reason": [
+            "synthetic_demo_match"
+          ]
+        }
+      ],
+      "registration_comparison": {
+        "lookup_status": "completed",
+        "registered_vehicle": {
+          "manufacturer": "Vauxhall",
+          "model": "Astra",
+          "colour": "White"
+        },
+        "mismatch_detected": true
+      },
+      "suspicious_match": true,
+      "synthetic_demo": true
+    },
+    {
+      "detection_id": "DET-002",
+      "track_id": "TRACK-5",
+      "timestamp_seconds": 1.9,
+      "frame_number": 546,
+      "vehicle": {
+        "type": "sedan",
+        "manufacturer": "BMW",
+        "model": "5 Series",
+        "colour": "White"
+      },
+      "registration": {
+        "text": "GX15OGJ"
+      },
+      "candidate_matches": [],
+      "suspicious_match": false,
+      "registration_comparison": {
+        "lookup_status": "completed",
+        "registered_vehicle": {
+          "manufacturer": "BMW",
+          "model": "5 Series",
+          "colour": "White"
+        },
+        "mismatch_detected": false
+      },
+      "synthetic_demo": true
+    },
+    {
+      "detection_id": "DET-003",
+      "track_id": "TRACK-11",
+      "timestamp_seconds": 2.5,
+      "frame_number": 1446,
+      "vehicle": {
+        "type": "sedan",
+        "manufacturer": "Vauxhall",
+        "model": "Astra",
+        "colour": "Blue"
+      },
+      "registration": {
+        "text": "KHA05ZEK"
+      },
+      "candidate_matches": [],
+      "registration_comparison": {
+        "lookup_status": "completed",
+        "registered_vehicle": {
+          "manufacturer": "Vauxhall",
+          "model": "Astra",
+          "colour": "Blue"
+        },
+        "mismatch_detected": false
+      },
+      "suspicious_match": false,
+      "synthetic_demo": true
+    },
+    {
+      "detection_id": "DET-004",
+      "track_id": "TRACK-8",
+      "timestamp_seconds": 3.65,
+      "frame_number": 2205,
+      "vehicle": {
+        "type": "sedan",
+        "manufacturer": "Vauxhall",
+        "model": "Astra",
+        "colour": "Blue"
+      },
+      "registration": {
+        "text": "DEMO003"
+      },
+      "candidate_matches": [],
+      "registration_comparison": {
+        "lookup_status": "completed",
+        "registered_vehicle": {
+          "manufacturer": "Vauxhall",
+          "model": "Astra",
+          "colour": "Blue"
+        },
+        "mismatch_detected": false
+      },
+      "suspicious_match": false,
+      "synthetic_demo": true
+    }
+  ],
+  "summary": {
+    "total_vehicle_tracks": 4,
+    "total_detections": 4,
+    "candidate_detections": 1,
+    "suspicious_matches": 1
+  },
+  "demo_notes": "Synthetic demo inspired by bglog.txt. Timeline times are illustrative, not measured. AP05J colour changed from white to blue; DEMO003 is a synthetic plate for a blue Astra. Registry entries are fictional."
+}
